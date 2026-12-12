@@ -15,7 +15,7 @@
   --f-display: "Bricolage Grotesque", "Segoe UI", sans-serif;
   --f-texto: "Public Sans", "Segoe UI", sans-serif;
 
-  --max: 1520px;
+  --max: 95rem;
   --gut: clamp(1.25rem, 4vw, 4rem);
   --raio-s: 4px;
   --raio-m: 10px;
@@ -408,5 +408,5 @@ body { background: var(--papel); }
 .rodape .marca, .rodape h3, .rodape a:hover { color: #fff; }
 
 /* Telas grandes: tudo um pouco maior para ocupar melhor a largura */
-@media (min-width: 1680px) { html { font-size: 17.5px; } }
-@media (min-width: 2200px) { html { font-size: 19px; } :root { --max: 1760px; } }
+/* A partir de 1680px o tamanho cresce junto com a largura da tela (também cobre zoom reduzido) */
+@media (min-width: 1680px) { html { font-size: calc(10px + 0.45vw); } }
